@@ -25,7 +25,7 @@
     "test:spec": "babel-node src/index.spec.js"
   },
   "dependencies": {
-    "@babel/helper-plugin-utils": "^7.0.0"
+    "@babel/helper-plugin-utils": "^8.0.0"
   },
   "devDependencies": {
     "@babel/cli": "^7.6.2",
